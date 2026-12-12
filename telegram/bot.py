@@ -12,7 +12,7 @@ PHONE = '+7 (920) 133-53-53'
 ADDRESS = 'Рыбинск, Волжская набережная, 173, помещение II'
 MAP = 'https://yandex.ru/maps/org/75281647731/'
 BOOK = os.getenv('BOOKING_URL', '').strip()
-NAME = os.getenv('BOT_USERNAME', '').strip().lstrip('@')
+NAME = os.getenv('BOT_USERNAME', 'LaserMedRybinskBot').strip().lstrip('@')
 
 def link(text, url):
     return {'text': text, 'url': url}
