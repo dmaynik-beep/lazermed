@@ -5,7 +5,9 @@ class Test(unittest.TestCase):
     def test_phone(self):
         reply=menu(self.msg,'')
         self.assertIn('133-53-53',reply['text'])
-        self.assertEqual(len(reply['reply_markup']['inline_keyboard']),4)
+        rows = reply['reply_markup']['inline_keyboard']
+        self.assertEqual(len(rows),5)
+        self.assertEqual(rows[3], [{'text':'Дерматология и трихология','url':'https://lazermed-rybinsk.ru/trichology.html'}])
     def test_booking(self):
         url='https://n123.yclients.ru/'
         self.assertEqual(menu(self.msg,url)['reply_markup']['inline_keyboard'][0][0]['url'],url)
