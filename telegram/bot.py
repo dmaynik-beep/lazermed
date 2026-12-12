@@ -11,7 +11,7 @@ SITE = 'https://lazermed-rybinsk.ru/'
 PHONE = '+7 (920) 133-53-53'
 ADDRESS = 'Рыбинск, Волжская набережная, 173, помещение II'
 MAP = 'https://yandex.ru/maps/org/75281647731/'
-BOOK = os.getenv('BOOKING_URL', '').strip()
+BOOK = os.getenv('BOOKING_URL', 'https://n209638.yclients.ru/').strip()
 NAME = os.getenv('BOT_USERNAME', 'LaserMedRybinskBot').strip().lstrip('@')
 
 def link(text, url):
