@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 // Enable each option only after live verification.
-var telegramName='', bookingUrl='';
+var telegramName='LaserMedRybinskBot', bookingUrl='https://n209638.yclients.ru/';
 function choices(){
 var links=[];
 if(/^https:\/\/(?:[a-z0-9-]+\.)*yclients\.ru\/[^\s]*$/i.test(bookingUrl)) links.push(['Записаться онлайн',bookingUrl,'booking_yclients']);
