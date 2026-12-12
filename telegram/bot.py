@@ -28,7 +28,8 @@ def menu(message, booking=BOOK):
     rows.extend([
         [link('Цены на услуги', SITE+'prices.html')],
         [link('Лазерная эпиляция', SITE+'epilation.html')],
-        [link('Косметология', SITE+'cosmetology.html'), link('Трихология', SITE+'trichology.html')],
+        [link('Косметология', SITE+'cosmetology.html')],
+        [link('Дерматология и трихология', SITE+'trichology.html')],
         [link('Как добраться', MAP)]
     ])
     intro = ('Добро пожаловать в LaserMed!\n' if message.get('text','').startswith(('/start','/menu'))
